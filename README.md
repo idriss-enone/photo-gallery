@@ -40,7 +40,9 @@ Ce projet permet de pratiquer :
 
 ## Aperçu du résultat
 
-Voici un aperçu du rendu final de la page :
+Une démo en direct est disponible ici :
+
+https://idriss-enone.github.io/photo-gallery/
 
 ![Aperçu du projet](images/demo.PNG)
 
